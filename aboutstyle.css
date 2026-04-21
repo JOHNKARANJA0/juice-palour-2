@@ -1,0 +1,49 @@
+.about-hero p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about-section {
+    margin: 80px auto;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.about-offer {
+    background: radial-gradient(#fff, #ffd6d6);
+    padding: 80px 0;
+    margin: 40px 0;
+}
+
+.about-card {
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    background: #fff;
+    transition: transform 0.4s;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+}
+
+.about-card .fa {
+    font-size: 38px;
+    color: #ff523b;
+    margin-bottom: 14px;
+}
+
+.about-card h4 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.about-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
